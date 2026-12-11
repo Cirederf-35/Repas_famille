@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>À table</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#f4efe4">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Figtree:wght@500;700;800&display=swap">
 <style>
 :root{--fr:#D6E1E7;--ci:#1B2340;--mb:#2F5BEA;--mr:#E5484D;--mut:#4F6573;--line:#DCE5EA;--frame:#C3D0D7}
@@ -478,5 +483,6 @@ document.addEventListener('drop', e => {
   if (DEMO) { S.code = 'demo'; initDB(); } else if (saved) start(saved); else render();
 })();
 </script>
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
 </body>
 </html>
